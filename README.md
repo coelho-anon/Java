@@ -1,50 +1,52 @@
-# Java Studies
+# Estudos em Java
 
-This repository documents my learning journey with **Java**. It serves as a place to organize exercises, examples, and small programs created while studying the language.
+Este repositório reúne meus estudos e exercícios práticos em **Java**, servindo como um registro da minha evolução na linguagem ao longo da graduação.
 
-## About
+A ideia é manter aqui os códigos desenvolvidos durante o aprendizado, desde os primeiros exemplos até exercícios e projetos mais elaborados. Assim, o repositório também funciona como um histórico para consultar conteúdos anteriores, acompanhar meu progresso e revisar conceitos.
 
-I am studying **Systems Analysis and Development (Análise e Desenvolvimento de Sistemas — ADS)** at **Faculdade Descomplica**. Java is one of the subjects in this learning process, and this repository will be updated as I progress through the course and practice new concepts.
+## 🎓 Sobre os estudos
 
-The goal is to keep a record of what I have studied, put theory into practice, and track my development over time. The code here is primarily educational and may include simple exercises as well as future experiments.
+Atualmente, curso **Análise e Desenvolvimento de Sistemas (ADS) na Faculdade Descomplica**. Este repositório está relacionado à minha jornada acadêmica e ao aprendizado de programação com Java.
 
-## Current content
+A graduação oferece o contexto dos estudos, enquanto os arquivos deste projeto registram a parte prática: códigos, testes e atividades realizados durante esse processo.
 
-At the moment, the repository contains:
+## ☕ Sobre Java
 
-- `Hello_World.java` — a first Java program that displays a message in the console.
+Java é a linguagem utilizada neste repositório. Os exemplos serão adicionados gradualmente, acompanhando os conteúdos estudados e minha evolução na programação.
 
-New files and topics will be added gradually as I study.
+O primeiro arquivo, `Hello_World.java`, contém um programa simples que utiliza o método `main` para executar uma instrução e exibir a mensagem:
 
-## Topics
+```text
+Hello World!
+```
 
-This section will grow as new subjects are covered. It may include topics such as:
+## 📁 Estrutura atual
 
-- Java syntax and program structure
-- Variables and data types
-- Conditional statements and loops
-- Arrays and collections
-- Methods
-- Object-oriented programming
-- Exceptions and error handling
+```text
+Java/
+└── Hello_World.java
+```
 
-These are study topics and learning goals, not a claim that every subject has already been completed.
+A estrutura poderá mudar conforme novos exercícios e arquivos forem adicionados.
 
-## Tools
+## ▶️ Como executar
 
-- **Language:** Java
-- **IDE / code editor:** varies according to the exercises
-- **Education:** Faculdade Descomplica — Systems Analysis and Development (ADS)
+É necessário ter o **JDK (Java Development Kit)** instalado.
 
-## Running a program
-
-If Java is installed on your computer, you can compile and run a source file from the terminal. For example:
+No terminal, dentro da pasta do arquivo, execute:
 
 ```bash
 javac Hello_World.java
 java Hello_World
 ```
 
-## Purpose
+O primeiro comando compila o código. O segundo executa o programa.
 
-This is an ongoing study repository, not a finished application or a production project. Its purpose is to record practical exercises, organize learning materials, and make it easier to look back at my progress in Java throughout my ADS degree.
+## 🎯 Objetivo do repositório
+
+- Registrar minha evolução no aprendizado de Java.
+- Organizar exercícios e exemplos desenvolvidos durante os estudos.
+- Revisitar códigos e conceitos quando necessário.
+- Construir um histórico prático da minha formação em ADS.
+
+Este é um repositório de aprendizado, portanto seu conteúdo será atualizado conforme eu avançar nos estudos.
